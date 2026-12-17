@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 3D Viewport -->
+    <com.VirSans.VSstudio.MyGLSurfaceView
+        android:id="@+id/glViewport"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Compact Top Toolbar -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:orientation="horizontal"
+        android:background="#CC1E1E24"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/textEditorTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:text="V.S.Studio" />
+
+        <Button
+            android:id="@+id/btnAddObject"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="+ Add"
+            android:textSize="11sp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:layout_marginEnd="2dp" />
+
+        <Button
+            android:id="@+id/btnHierarchy"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Hierarchy"
+            android:textSize="11sp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:layout_marginEnd="2dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Save"
+            android:textSize="11sp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:layout_marginEnd="2dp" />
+
+		<Button
+            android:id="@+id/btnPlay"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="▶ Play"
+            android:textColor="#00E676"
+            android:textSize="11sp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:layout_marginEnd="2dp" />
+
+        <Button
+            android:id="@+id/btnInspector"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Inspector"
+            android:textSize="11sp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp" />
+			
+
+    </LinearLayout>
+
+    <!-- 6 Directional Movement Buttons Overlay (Bottom Left) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_margin="12dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnCamForward"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="44dp"
+            android:layout_height="36dp"
+            android:text="▲"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCamLeft"
+                style="?android:attr/buttonStyleSmall"
+                android:layout_width="44dp"
+                android:layout_height="36dp"
+                android:text="◄"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnCamBack"
+                style="?android:attr/buttonStyleSmall"
+                android:layout_width="44dp"
+                android:layout_height="36dp"
+                android:text="▼"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnCamRight"
+                style="?android:attr/buttonStyleSmall"
+                android:layout_width="44dp"
+                android:layout_height="36dp"
+                android:text="►"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Elevation Controls (Up / Down) (Bottom Right) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="12dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnCamUp"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="44dp"
+            android:layout_height="36dp"
+            android:text="UP"
+            android:textSize="10sp"
+            android:layout_marginBottom="4dp" />
+
+        <Button
+            android:id="@+id/btnCamDown"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="44dp"
+            android:layout_height="36dp"
+            android:text="DN"
+            android:textSize="10sp" />
+
+    </LinearLayout>
+
+</RelativeLayout>
